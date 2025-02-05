@@ -1,6 +1,6 @@
 ## Home
 
-[[Home]]
+[[Information|Home]]
 
 ## Scripts
 
